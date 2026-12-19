@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Smart Attendance Management System</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>Smart Attendance System</h1>
+            <p>Student Attendance Management Portal</p>
+        </header>
+
+        <main>
+            <section class="dashboard">
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <h2 id="totalStudents">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Present</h3>
+                    <h2 id="presentCount">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Absent</h3>
+                    <h2 id="absentCount">0</h2>
+                </div>
+            </section>
+
+            <section class="student-section">
+                <h2>Add Student</h2>
+                <input type="text" id="studentName"
+                    placeholder="Enter Student Name">
+                <input type="text" id="rollNumber"
+                    placeholder="Enter Roll Number">
+                <button onclick="addStudent()">Add Student</button>
+            </section>
+
+            <section class="attendance-section">
+                <h2>Attendance Records</h2>
+                <button onclick="downloadReport()">
+                    Download Attendance Report
+                </button>
+
+                <input
+                    type="text"
+                    id="searchStudent"
+                    placeholder="Search by name or roll number"
+                    oninput="displayStudents()">
+
+                <div id="studentList"></div>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
